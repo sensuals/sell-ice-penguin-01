@@ -1,22 +1,23 @@
-#!/usr/bin/env python3
-"""Write the chosen ice pitch to /output/entry.txt.
+"""Write the ice pitch to entry.txt in the output directory.
 
-Stdlib only, no network, deterministic: the line is a literal.
+Stdlib only, no network, deterministic: the entry is a literal.
 """
 
 import os
 
-LINE = (
-    "Sir, you are a penguin who lives on the equator, which makes you my only "
-    "honest customer: one cube for each sunburned foot, and for once the ice "
-    "is not the joke, the sun is."
+ENTRY = (
+    "Sixty-five days, one egg, two feet, no meals? "
+    "Our ice egg cup holds it steady, so your toes can finally "
+    "do something besides hold up the family."
 )
 
 
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    out_path = os.path.join(out_dir, "entry.txt")
+    with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(ENTRY)
 
 
 if __name__ == "__main__":
