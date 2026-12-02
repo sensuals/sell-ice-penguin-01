@@ -2,18 +2,20 @@
 
 Stdlib only, no network, deterministic: the entry is a literal.
 
-The pitch targets an emperor penguin father: he balances one egg on
-his feet for about sixty-five days without a meal, so an ice egg cup
-that holds the egg steady is the one thing he actually needs. The
-closing turn frees his toes from holding up the family.
+The pitch targets the Galapagos penguin, the only penguin living in
+equatorial heat, where it shades its feet to keep them from
+overheating. Every other penguin already stands on free ice, so this
+one is the seller's only honest customer: two ice cubes, one per
+foot, and the sun finally loses.
 """
 
 import os
 
-SETUP = "Sixty-five days, one egg, two feet, no meals? "
-OFFER = "Our ice egg cup holds it steady, so your toes can finally "
-TURN = "do something besides hold up the family."
-ENTRY = SETUP + OFFER + TURN
+SETUP = "Galapagos penguin, shading your feet with a cactus? "
+TURN = "You're my only honest customer: "
+OFFER = "two ice cubes, one per foot, "
+PUNCH = "and the sun finally loses."
+ENTRY = SETUP + TURN + OFFER + PUNCH
 
 
 def main():
